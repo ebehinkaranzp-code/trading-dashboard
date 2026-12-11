@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T06:52:23.000083+00:00",
+  "generatedAt": "2026-12-11T09:09:10.616280+00:00",
   "discovery": "all data/**/markets.json files with a valid markets object",
   "sources": [
     {
